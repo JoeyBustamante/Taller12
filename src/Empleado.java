@@ -3,16 +3,14 @@ public abstract class Empleado {
     private double salarioBase;
     private int horasTrabajadas;
     private String departamento;
-    private double tarifaHora;
     private String genero;
 
-    public Empleado(String nombre, double salarioBase, int horasTrabajadas, double tarifaHora, String departamento, String genero) {
+    public Empleado(String nombre, double salarioBase, int horasTrabajadas, String departamento, String genero) {
         validarHoras(horasTrabajadas);
         validarSalario(salarioBase);
         this.nombre = nombre;
         this.salarioBase = salarioBase;
         this.horasTrabajadas = horasTrabajadas;
-        this.tarifaHora = tarifaHora;
         this.departamento = departamento;
         this.genero = genero;
     }
@@ -50,7 +48,6 @@ public abstract class Empleado {
     public String getNombre() { return nombre; }
     public double getSalarioBase() { return salarioBase; }
     public int getHorasTrabajadas() { return horasTrabajadas; }
-    public double getTarifaHora() { return tarifaHora; }
     public String getDepartamento() { return departamento; }
     public String getGenero() { return genero; }
 }

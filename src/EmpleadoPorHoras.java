@@ -1,7 +1,8 @@
 public class EmpleadoPorHoras extends Empleado {
+    private double tarifaHora;
 
     public EmpleadoPorHoras(String nombre, int horasTrabajadas, double tarifaHora, String departamento, String genero) {
-        super(nombre, 0, horasTrabajadas, tarifaHora, departamento, genero);
+        super(nombre, 0, horasTrabajadas, departamento, genero);
     }
 
     @Override
@@ -10,4 +11,10 @@ public class EmpleadoPorHoras extends Empleado {
         salario += calcularBonoDepartamento();
         return salario;
     }
+
+
+    public double getTarifaHora() {
+        return tarifaHora;
+    }
+    
 }
