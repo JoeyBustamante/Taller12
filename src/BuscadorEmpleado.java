@@ -1,7 +1,7 @@
 import java.util.List;
 
 public class BuscadorEmpleado {
-    private BuscadorEmpleado() {} // Evita instanciación
+    private BuscadorEmpleado() {} 
 
     public static Empleado buscarEmpleadoPorNombre(String nombre, List<Empleado> empleados) {
         for (Empleado empleado : empleados) {
